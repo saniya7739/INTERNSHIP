@@ -1,0 +1,12 @@
+node_modules/
+
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+.env
+.env.*
+!.env.example
+
+CareerSwami_Project1_full-stack-web-development.pdf
+CS_full-stack-web-development_Starter_Kit/
