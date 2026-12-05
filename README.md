@@ -186,7 +186,7 @@ Below is the verbatim terminal evidence captured from `npm test`:
   PASS: CASE 4: Data persists across server restarts (SQLite file backing)
 
 ===============================================================
- Test Summary: 14 Passed, 0 Failed
+ Test Summary: 16 Passed, 0 Failed
 ===============================================================
 ```
 
@@ -248,7 +248,7 @@ Full specification available in [`docs/API_CONTRACT.md`](docs/API_CONTRACT.md).
 - [x] `src/db.js`: SQLite schema, triggers, and atomic functions
 - [x] `src/server.js`: Native HTTP REST server and static file server
 - [x] `public/`: Interactive web UI with live concurrency testing and response inspector
-- [x] `test/test-suite.js`: 14 automated validation tests
+- [x] `test/test-suite.js`: 16 automated validation tests
 - [x] `test/test-concurrency.js`: 10-worker race condition stress test
 - [x] `evidence-log.csv`: Completed evidence log
 - [x] `file-index.csv`: Submission file inventory
